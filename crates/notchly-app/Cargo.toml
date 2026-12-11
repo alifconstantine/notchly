@@ -1,0 +1,20 @@
+[package]
+name = "notchly-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "notchly"
+path = "src/main.rs"
+
+[dependencies]
+chrono.workspace = true
+notchly-core.workspace = true
+notchly-platform.workspace = true
+notchly-render.workspace = true
+notchly-services.workspace = true
+notchly-settings-host.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

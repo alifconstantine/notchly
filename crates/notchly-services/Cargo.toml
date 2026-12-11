@@ -1,0 +1,12 @@
+[package]
+name = "notchly-services"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+image.workspace = true
+notchly-core.workspace = true
+tracing.workspace = true
+windows.workspace = true

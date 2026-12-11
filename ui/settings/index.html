@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notchly Settings</title>
+  <!-- NOTCHLY_STYLES -->
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar (macOS System Settings dark charcoal, zero macOS traffic lights — native Windows caption) -->
+    <aside class="sidebar">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </span>
+        <input id="searchInput" class="search-input" type="search" placeholder="Search" autocomplete="off" />
+        <div id="searchPopup" class="search-popup hidden" role="listbox"></div>
+      </div>
+
+      <nav id="sidebarNav" class="nav-list" aria-label="Settings sections"></nav>
+    </aside>
+
+    <!-- Right Content Pane -->
+    <main class="main-pane">
+      <header class="top-bar">
+        <div class="top-bar-left">
+          <div class="history-pill" role="group" aria-label="Navigation history">
+            <button id="navBackBtn" class="history-btn" type="button" title="Back" disabled>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <span class="history-sep"></span>
+            <button id="navFwdBtn" class="history-btn" type="button" title="Forward" disabled>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <h1 id="pageTitle" class="page-title">Home</h1>
+        </div>
+        <div class="top-bar-right">
+          <div class="mode-pill" role="group" aria-label="Settings mode">
+            <button id="modeSimpleBtn" class="mode-pill-btn active" type="button" data-i18n="mode_simple">Simple</button>
+            <button id="modeAdvancedBtn" class="mode-pill-btn" type="button" data-i18n="mode_advanced">Advanced</button>
+          </div>
+          <span id="liveStatusBadge" class="status-badge">
+            <span class="status-dot"></span>
+            <span id="liveStatusText">Live</span>
+          </span>
+        </div>
+      </header>
+
+      <div id="pageContent" class="page-scroll"></div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <!-- NOTCHLY_SCRIPT -->
+</body>
+</html>

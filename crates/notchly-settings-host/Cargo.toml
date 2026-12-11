@@ -1,0 +1,16 @@
+[package]
+name = "notchly-settings-host"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+notchly-core.workspace = true
+notchly-platform.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tao.workspace = true
+tracing.workspace = true
+windows.workspace = true
+wry.workspace = true

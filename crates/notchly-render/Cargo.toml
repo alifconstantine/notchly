@@ -1,0 +1,20 @@
+[package]
+name = "notchly-render"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+cosmic-text.workspace = true
+glam.workspace = true
+image.workspace = true
+liquid-rust.workspace = true
+notchly-core.workspace = true
+notchly-platform.workspace = true
+pollster.workspace = true
+raw-window-handle.workspace = true
+resvg.workspace = true
+tracing.workspace = true
+wgpu.workspace = true
